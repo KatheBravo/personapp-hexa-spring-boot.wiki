@@ -1,0 +1,10 @@
+### PersonApp — Wiki
+* [Inicio](Home)
+* [Arquitectura Hexagonal](Arquitectura-Hexagonal)
+* [Modelo de Datos y Scripts](Modelo-de-Datos-y-Scripts)
+* [Mappers y Errores Corregidos](Mappers-y-Errores-Corregidos)
+* [Upgrade Java 21 y Compatibilidad](Upgrade-Java-y-Compatibilidad)
+* [API REST y Swagger 3](API-REST-y-Swagger)
+* [Aplicación CLI y Agregación](Aplicacion-CLI-y-Agregacion)
+* [Contenerización y Despliegue](Contenerizacion-y-Despliegue)
+* [Pruebas y CI](Pruebas-y-CI)
